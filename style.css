@@ -1,0 +1,462 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7fb;
+    color: #1f2937;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #ffffff;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, .08);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    margin-left: 30px;
+    color: #374151;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.navbar nav a:hover {
+    color: #2563eb;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 8%;
+    gap: 60px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.label {
+    color: #2563eb;
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+    color: #111827;
+}
+
+.description {
+    color: #6b7280;
+    line-height: 1.8;
+    margin-bottom: 35px;
+    font-size: 16px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.button {
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: .3s;
+    display: inline-block;
+}
+
+.primary-button {
+    background: #2563eb;
+    color: white;
+}
+
+.primary-button:hover {
+    background: #1d4ed8;
+}
+
+.secondary-button {
+    border: 2px solid #2563eb;
+    color: #2563eb;
+}
+
+.secondary-button:hover {
+    background: #2563eb;
+    color: white;
+}
+
+/* ================= CARD STATUS ================= */
+
+.hero-card {
+    width: 340px;
+    background: white;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .08);
+    border: 1px solid #e5e7eb;
+}
+
+.shield-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.active-status {
+    color: #16a34a;
+    font-weight: 700;
+    margin: 20px 0;
+}
+
+.monitoring-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 14px;
+    color: #4b5563;
+}
+
+/* ================= FEATURES ================= */
+
+.features {
+    padding: 100px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    color: #111827;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.feature-card {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .05);
+    border: 1px solid #f3f4f6;
+    transition: .3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .1);
+}
+
+.feature-icon {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    margin-bottom: 12px;
+    color: #1f2937;
+}
+
+.feature-card p {
+    color: #6b7280;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* ================= EVALUATION SECTION ================= */
+
+.evaluation {
+    padding: 100px 8%;
+    background: white;
+}
+
+.evaluation-buttons {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.evaluation-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+    text-decoration: none;
+    background: #eef5ff;
+    border-radius: 15px;
+    color: #1f2937;
+    border: 1px solid #dbeafe;
+    transition: .3s;
+}
+
+.evaluation-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(37, 99, 235, 0.12);
+}
+
+.attack-card {
+    background: #fff3f3;
+    border: 1px solid #fee2e2;
+}
+
+.attack-card:hover {
+    box-shadow: 0 12px 30px rgba(220, 38, 38, 0.12);
+}
+
+.evaluation-icon {
+    font-size: 45px;
+}
+
+.evaluation-card h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.evaluation-card p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* ================= ABOUT ================= */
+
+.about {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 36px;
+    margin: 25px 0;
+    color: #111827;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+    color: #6b7280;
+    font-size: 16px;
+}
+
+/* ================= EVALUATION PAGE STYLES ================= */
+
+.evaluation-page {
+    min-height: 100vh;
+    padding-top: 40px;
+    padding-bottom: 80px;
+}
+
+.evaluation-hero {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 60px 25px 30px;
+    text-align: center;
+}
+
+.evaluation-hero h1 {
+    margin: 12px 0 18px;
+    font-size: 48px;
+    color: #111827;
+}
+
+.evaluation-options {
+    width: min(1100px, 90%);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    padding: 30px 0 60px;
+}
+
+.evaluation-option-card {
+    padding: 35px;
+    border-radius: 20px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.evaluation-option-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.evaluation-status {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.legitimate-card .evaluation-status {
+    background: #e6f4ea;
+    color: #137333;
+}
+
+.attack-card .evaluation-status {
+    background: #fce8e6;
+    color: #c5221f;
+}
+
+.evaluation-option-card h2 {
+    margin-bottom: 15px;
+    font-size: 24px;
+    color: #111827;
+}
+
+.evaluation-details {
+    margin: 20px 0;
+    padding: 18px;
+    border-radius: 12px;
+    background: #f9fafb;
+    border: 1px solid #f3f4f6;
+    font-size: 14px;
+}
+
+.danger-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 10px;
+    background: #dc2626;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.danger-btn:hover {
+    background: #b91c1c;
+}
+
+/* ================= METHODOLOGY ================= */
+
+.methodology-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.methodology-section h2 {
+    margin: 14px 0 40px;
+    font-size: 36px;
+    color: #111827;
+}
+
+.methodology-grid {
+    width: min(1100px, 100%);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.methodology-item {
+    padding: 30px;
+    border-radius: 18px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+}
+
+.methodology-item span {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 32px;
+    font-weight: 800;
+    color: #2563eb;
+}
+
+/* ================= ANIMATIONS ================= */
+
+.hidden {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .feature-grid,
+    .evaluation-buttons,
+    .evaluation-options,
+    .methodology-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-card {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}

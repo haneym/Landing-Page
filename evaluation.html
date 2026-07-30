@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishCat Security - Evaluation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">🐱 PhishCat Security</div>
+        <nav>
+            <a href="index.html#home">Home</a>
+            <a href="index.html#features">Features</a>
+            <a href="evaluation.html">Evaluation</a>
+            <a href="index.html#about">About</a>
+        </nav>
+    </header>
+
+    <main class="evaluation-page">
+
+        <section class="evaluation-hero hidden">
+            <p class="section-label label">System Evaluation</p>
+            <h1>Evaluation Dashboard</h1>
+            <p class="description">
+                Test PhishCat's low-latency detection performance under real-world scenarios. 
+                Compare false-positive rates on legitimate portals against detection capabilities during controlled dynamic DOM attacks.
+            </p>
+        </section>
+
+        <section class="evaluation-options hidden">
+
+            <!-- Legitimate Site Test Card -->
+            <article class="evaluation-option-card legitimate-card">
+                <div class="evaluation-icon">🎓</div>
+                <span class="evaluation-status">FALSE-POSITIVE TEST</span>
+                <h2>Legitimate Website</h2>
+                <p>
+                    Open the official UiTM Student Portal to evaluate baseline capturing and ensure zero false-positive alerts on trusted environments.
+                </p>
+                <div class="evaluation-details">
+                    <p><strong>Target URL:</strong> istudent.uitm.edu.my</p>
+                    <p><strong>Expected Risk Score:</strong> 0% (Low)</p>
+                </div>
+                <a 
+                    class="button primary-button" 
+                    href="https://istudent.uitm.edu.my/index_isp.htm" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                >
+                    Launch Legitimate Site
+                </a>
+            </article>
+
+            <!-- Attack Simulation Test Card -->
+            <article class="evaluation-option-card attack-card">
+                <div class="evaluation-icon">⚠️</div>
+                <span class="evaluation-status">ATTACK SIMULATION</span>
+                <h2>Attack Simulation</h2>
+                <p>
+                    Execute controlled dynamic DOM modifications such as form action manipulation, script injections, and password field insertion.
+                </p>
+                <div class="evaluation-details">
+                    <p><strong>Target Environment:</strong> Local Sandbox</p>
+                    <p><strong>Expected Risk Score:</strong> High (>= 80%)</p>
+                </div>
+                <a class="danger-btn" href="simulation.html">
+                    Run Attack Simulation
+                </a>
+            </article>
+
+        </section>
+
+        <!-- Methodology Section -->
+        <section class="methodology-section hidden">
+            <p class="section-label label">Testing Framework</p>
+            <h2>Evaluation Methodology</h2>
+
+            <div class="methodology-grid">
+                <div class="methodology-item">
+                    <span>01</span>
+                    <h3>Baseline Capture</h3>
+                    <p>Captures initial HTML DOM structure upon page complete load using WeakMaps for efficient memory management.</p>
+                </div>
+
+                <div class="methodology-item">
+                    <span>02</span>
+                    <h3>DOM Mutation Event</h3>
+                    <p>Monitors runtime attribute modifications and child node insertions via MutationObserver.</p>
+                </div>
+
+                <div class="methodology-item">
+                    <span>03</span>
+                    <h3>Latency & Risk Metrics</h3>
+                    <p>Measures execution detection latency in milliseconds and calculates composite risk score percentage.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 PhishCat Security · Academic Security Research Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

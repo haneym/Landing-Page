@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishCat Security</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">🐱 PhishCat Security</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="evaluation.html">Evaluation</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main id="home">
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="label">Browser-Based Anti-Phishing Protection</p>
+
+                <h1>
+                    Detect Dynamic Phishing Attacks
+                    Before Users Submit Sensitive Information
+                </h1>
+
+                <p class="description">
+                    PhishCat Security monitors web components in real time
+                    and detects unauthorised changes to forms, hyperlinks,
+                    iframes, scripts and password fields.
+                </p>
+
+                <div class="hero-buttons">
+                    <a
+                        class="button primary-button"
+                        href="https://istudent.uitm.edu.my/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Open Student Portal
+                    </a>
+
+                    <a
+                        class="button secondary-button"
+                        href="simulation.html"
+                    >
+                        Run Attack Simulation
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="shield-icon">🛡️</div>
+                <h2>Protection Status</h2>
+                <p class="active-status">● Active</p>
+
+                <div class="monitoring-list">
+                    <span>✓ Runtime DOM monitoring</span>
+                    <span>✓ Trusted-domain verification</span>
+                    <span>✓ Low-latency threat detection</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <div class="section-heading">
+                <p class="label">Core Features</p>
+                <h2>How PhishCat protects users</h2>
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Runtime Monitoring</h3>
+                    <p>
+                        Monitors dynamic changes made to web components
+                        after the page has loaded.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Low-Latency Detection</h3>
+                    <p>
+                        Detects suspicious modifications quickly and
+                        records the detection time.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Resource Verification</h3>
+                    <p>
+                        Verifies forms, hyperlinks, scripts and iframes
+                        against trusted domains.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Evaluation Section -->
+        <section id="evaluation" class="evaluation">
+            <div class="section-heading">
+                <p class="label">System Evaluation</p>
+                <h2>Choose an evaluation scenario</h2>
+                <p class="description">
+                    Open the legitimate UiTM Student Portal to evaluate
+                    false-positive behaviour, or run a controlled attack
+                    simulation on the local demonstration website.
+                </p>
+            </div>
+
+            <div class="evaluation-buttons">
+                <a
+                    class="evaluation-card"
+                    href="https://istudent.uitm.edu.my/index_isp.htm"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <span class="evaluation-icon">🎓</span>
+                    <div>
+                        <h3>Legitimate Website</h3>
+                        <p>Open the UiTM Student Portal</p>
+                    </div>
+                </a>
+
+                <a
+                    class="evaluation-card attack-card"
+                    href="simulation.html"
+                >
+                    <span class="evaluation-icon">⚠️</span>
+                    <div>
+                        <h3>Attack Simulation</h3>
+                        <p>Run controlled DOM modifications</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <p class="label">Final-Year Project</p>
+
+            <h2>
+                Low-Latency Dynamic Web Component Integrity
+                Verification for Anti-Phishing
+            </h2>
+
+            <p>
+                PhishCat Security is a Chrome extension developed to detect
+                suspicious runtime changes in web pages and warn users before
+                sensitive information is submitted.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            © 2026 PhishCat Security · Academic Security Research Project
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
